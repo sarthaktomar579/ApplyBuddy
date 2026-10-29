@@ -24,6 +24,8 @@ from app.api.ai_providers import router as ai_providers_router
 from app.services.seed_data import seed_default_user
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """Startup and shutdown events."""
